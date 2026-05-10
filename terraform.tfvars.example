@@ -1,0 +1,13 @@
+aws_region       = "us-east-1"
+project_name     = "rp"
+domain_name      = "yourdomain.com"
+frontend_domain  = "resume.yourdomain.com"
+api_domain       = "api.yourdomain.com"
+sender_email     = "your-email@gmail.com"
+db_username      = "portaladmin"
+db_password      = "YourStrongPassword123!"
+desired_capacity = 1
+min_size         = 1
+max_size         = 3
+frontend_bucket = "rp-frontend.yourdomain"
+resumes_bucket  = "rp-resumes.yourdomain"
